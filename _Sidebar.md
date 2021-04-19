@@ -1,6 +1,6 @@
 # Overview
-### [Welcome](Welcome)
+[Welcome](Welcome)
 
 # Quick Start
-### [Setting up your project](Setting-up-your-project)
-### [Creating Attributes](Creating-Attributes)
+[Setting up your project](Setting-up-your-project)
+[Creating Attributes](Creating-Attributes)
