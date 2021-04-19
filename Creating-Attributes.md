@@ -1,5 +1,3 @@
-Attributes are numerical values used to describe the state of a character in a game.  The `Attribute System` allows you to define attributes by `Attribute` assets using `Assets | Create | Gameplay Ability System | Attribute`.  These assets can optionally be given a `Name` in the Inspector to help identify them.
-
 Attributes created this way are fairly simple, and may not be suitable for more complex games.  For example, what if our game had characters with `Armour`, which was dependent on another stat, `Agility`?  We can create novel types of attributes by subclassing `AttributeScriptableObject` and overriding the `CalculateInitialValue` and/or `CalculateCurrentAttributeValue` methods.
 
 In this repository, we have three primary attributes: `Strength`, `Agility`, `Intelligence`, which are all assets of `AttributeSCriptableObject`.  We also have numerous other stats that are a linear function of one of these stats - for example, the `Armour` stat is a linear function of `Agility`, given by the formula: `0.17 * Agility + 4`.
