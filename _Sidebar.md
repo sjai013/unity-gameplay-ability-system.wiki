@@ -4,4 +4,4 @@
 # Quick Start
 [Setting up your project](Setting-up-your-project)
 
-[Creating Attributes](Creating-Attributes)
+[Custom Attributes](Custom-Attributes)
