@@ -34,3 +34,5 @@ public class LinearDerivedAttributeScriptableObject : AttributeScriptableObject
 ```
 
 This new type of attribute allows us to define attributes using the straight-line equation `y = mx + c`, allowing us to create attributes which are a linear function of another attributes.
+
+Alternatively, we could have used a AnimationCurve property to calculate the stat, or a CSV file containing the data.
