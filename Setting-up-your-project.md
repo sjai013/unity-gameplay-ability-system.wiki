@@ -5,10 +5,9 @@ Create a new Unity project, or open an existing one.
 Import the required packages using the Unity Package Manager:
 1. Select `Window | Package Manager`
 2. Select the `+` icon, and select `Add package from git URL`
-3. Copy-paste the URL `https://github.com/sjai013/unity-attribute-system.git`
+3. Copy-paste the URL `https://github.com/sjai013/unity-gameplay-ability-system.git#upm`
 
-Repeat the above steps for the other two dependencies (in the order specified below):
-`https://github.com/sjai013/unity-gameplay-tags.git` and then `https://github.com/sjai013/unity-ability-system.git`.
+This will import the latest version of the Gameplay Ability System package.
 
 ## Set up the Attribute System
 1. Create Attribute assets to represent the various stats your game requires (`Assets | Create | Gameplay Ability System | Attribute`).  Give the asset a descriptive name, and optionally specify a value for the "Name" of the asset in the Inspector.
