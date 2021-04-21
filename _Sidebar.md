@@ -5,3 +5,5 @@
 [Setting up your project](Setting-up-your-project)
 
 [Custom Attributes](Custom-Attributes)
+
+[Attribute Events](Attribute-Events)
