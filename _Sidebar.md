@@ -7,3 +7,5 @@
 [Custom Attributes](Custom-Attributes)
 
 [Attribute Events](Attribute-Events)
+
+[Gameplay Tags](Gameplay-Tags)
