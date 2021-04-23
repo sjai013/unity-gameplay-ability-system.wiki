@@ -1,6 +1,6 @@
 `Gameplay Effects` are reponsible for applying attribute modifications.  The built-in `Gameplay Effect` caters for numerous scenarios, such as damage-over-time effects, temporary buffs, permanent buffs, etc.  These should generally be sufficient for nearly all use cases.
 
-We'll create a simple `Gameplay Effect` that applies a temporary debuff that reduces a character's current health by 1 for 5 seconds, and then reverts it.  For this exercise, you should have an `Attribute` representing health ready to go.
+We'll create a simple `Gameplay Effect` that applies a temporary buff that increases a character's current health by 1 for 5 seconds, and then reverts it.  For this exercise, you should have an `Attribute` representing health ready to go.
 
 ## Creating a Gameplay Effect
 Begin by creating a new `Gameplay Effect` asset by going to `Asset | Create | Gameplay Ability System | Gameplay Effect Definition`, and give it a useful name.
@@ -31,10 +31,10 @@ The attribute modifications in `Attribute Modifiers` take place when the `Gamepl
 3. The `Modifier Magnitude`, same as that defined for the `Duration`, but here it is used to calculate the magnitude of the `Attribute` modification.
 4. The `Multplier`, which multiplies the result from the `Modifier Magnitude`.
 
-For this sample, select any suitable `Attribute` already created, such as health, and select the `Simple Float` `Modifier Magnitude` created earlier, so we can use the `Multiplier` property to control the magnitude.  Set the `Multiplier` to -1, and the `Operation` to `Add`.  This will reduce the target `Attribute` by 1 while the `Gameplay Effect` is active.
+For this sample, select any suitable `Attribute` already created, such as health, and select the `Simple Float` `Modifier Magnitude` created earlier, so we can use the `Multiplier` property to control the magnitude.  Set the `Multiplier` to 1, and the `Operation` to `Add`.  This will increase the target `Attribute` by 1 while the `Gameplay Effect` is active.
 
 ### Gameplay Effect Tags
-For this example, we'll define an `Asset Tag` only.  Create a new `Gameplay Tag` via the `Assets | Create | Gameplay Ability System | Tag` menu, and call it `Physical.Damage.Debuff`.  We won't worry about setting up it's ancestors.  
+For this example, we'll define an `Asset Tag` only.  Create a new `Gameplay Tag` via the `Assets | Create | Gameplay Ability System | Tag` menu, and call it `Stats.Health.Buff`.  We won't worry about setting up it's ancestors.  
 
 Assign this new tag to the `Asset Tag` of our new `Gameplay Effect`.
 
@@ -54,4 +54,4 @@ We assume the `AbilitySystemCharacter` property is called `abilitySystemCharacte
 GameplayEffectSpec spec = abilitySystemCharacter.MakeOutgoingSpec(gameplayEffect);
 abilitySystemCharacter.ApplyGameplayEffectSpecToSelf(spec);
 ```
-When this code is executed, the `Ability System Character` will have their health reduced by 1 for 5 seconds, and then it will revert back, and will also have the `Physical.Damage.Debuff` `Gameplay Tag` applied while the `Gameplay Effect` is active.  Since we have not added any other `Gameplay Effect` conditions (using `Gameplay Tags`), this `Gameplay Effect` can be applied endlessly (with an instance of `Physical.Damage.Debuff` for each active application).  If we wished for only 1 instance of this `Gameplay Effect` to be applied at any given time, we could add the `Physical.Damage.Debuff` `Gameplay Tag` to the `Application Required Tags / Ignore Tags` list.
+When this code is executed, the `Ability System Character` will have their health reduced by 1 for 5 seconds, and then it will revert back, and will also have the `Physical.Damage.Debuff` `Gameplay Tag` applied while the `Gameplay Effect` is active.  Since we have not added any other `Gameplay Effect` conditions (using `Gameplay Tags`), this `Gameplay Effect` can be applied endlessly (with an instance of `Stats.Health.Buff` for each active application).  If we wished for only 1 instance of this `Gameplay Effect` to be applied at any given time, we could add the `Stats.Health.Buff` `Gameplay Tag` to the `Application Required Tags / Ignore Tags` list.
