@@ -9,3 +9,5 @@
 [Attribute Events](Attribute-Events)
 
 [Gameplay Tags](Gameplay-Tags)
+
+[Gameplay Effects](Gameplay-Effects)
