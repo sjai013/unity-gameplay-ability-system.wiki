@@ -19,7 +19,8 @@ The `Duration Modifier` and `Duration Multiplier` is used if the `Duration Polic
 The `Duration Modifier` calculates the base duration of the `Gameplay Effect`, using an asset derived from `ModifierMagnitudeScriptableObject` to do the calculation by calling its `CalculateMagnitude` method.  For this example, we'll use the `Simple Float` `Modifier Magnitude` (included in the package), which we can configure to always provide a value of 1, allowing us to use the `Duration Multiplier` property to determine how long the effect should last.
 
 Create the `Simple Float` `Modifier Magnitude` asset by going to `Asset | Create | Gameplay Ability System | Gameplay Effect | Modifier Magnitude | Simple Float`, and set the `Scaling Function` curve to a straight horizontal line: `y = 1`:
-![Simple Float Modifier Magnitude](/images/simple-float-1.png).
+
+![[images/simple-float-1.png]].
 
 Assign this new asset to the `Duration Modifier` of the `Gameplay Effect`, and set the `Duration Multiplier` to 5 so the effect lasts for 5 seconds.
 
