@@ -20,7 +20,7 @@ The `Duration Modifier` calculates the base duration of the `Gameplay Effect`, u
 
 Create the `Simple Float` `Modifier Magnitude` asset by going to `Asset | Create | Gameplay Ability System | Gameplay Effect | Modifier Magnitude | Simple Float`, and set the `Scaling Function` curve to a straight horizontal line: `y = 1`:
 
-![[images/simple-float-1.png]].
+[[images/simple-float-1.png]].
 
 Assign this new asset to the `Duration Modifier` of the `Gameplay Effect`, and set the `Duration Multiplier` to 5 so the effect lasts for 5 seconds.
 
