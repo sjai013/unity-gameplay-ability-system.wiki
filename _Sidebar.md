@@ -1,5 +1,5 @@
 # Overview
-[Welcome](Welcome)
+[Home](Home)
 
 # Quick Start
 [Setting up your project](Setting-up-your-project)
