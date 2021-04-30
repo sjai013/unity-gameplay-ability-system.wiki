@@ -6,6 +6,8 @@
 
 [Gameplay Effects](Gameplay-Effects)
 
+[A Simple Ability](A-simple-ability)
+
 # Advanced
 [Gameplay Tags](Gameplay-Tags)
 

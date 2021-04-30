@@ -45,7 +45,7 @@ Applying a `Gameplay Effect` is a two-step process:
 1. Create a `Gameplay Effect Spec`, which is a unique instance of a `Gameplay Effect`.
 2. Apply the `Gameplay Effect Spec` to a character
 
-We assume the `AbilitySystemCharacter` property is called `abilitySystemCharacter`, and the `Gameplay Effect` is `gameplayEffect`.
+Assuming the `AbilitySystemCharacter` is called `abilitySystemCharacter`, and the `Gameplay Effect` is `gameplayEffect`:
 
 ```csharp
 // Variables required:
