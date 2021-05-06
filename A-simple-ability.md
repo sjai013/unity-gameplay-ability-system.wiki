@@ -1,6 +1,4 @@
-In the previous section, we applied a `Gameplay Effect` manually.  Usually, you would use an `Ability` to orchestrate the application of `Gameplay Effects`, as well as performing/timing animations, etc.  The `Ability` is the cornerstone of the `Gameplay Ability System`, and is the most complex component.  Since `Abilities` are highly game-specific, these will require coding to develop as appropriate.  The `Gameplay Ability System` comes with two built-in types of abilities:
-1. `Initialise Stats Ability` - Used to initialise stats for a character.
-2. `Simple Ability` - An ability that applies a single `Gameplay Effect` to the activating character.
+In the previous section, we applied a `Gameplay Effect` manually.  Usually, you would use an `Ability` to orchestrate the application of `Gameplay Effects`, as well as performing/timing animations, etc.  The `Ability` is the cornerstone of the `Gameplay Ability System`, and is the most complex component.  Since `Abilities` are highly game-specific, these will require coding to develop as appropriate.
 
 An ability references various other assets, which at a minimum include:
 1. Cooldown Gameplay Effect
