@@ -6,7 +6,7 @@
 
 [Gameplay Effects](Gameplay-Effects)
 
-[Initialising Stats](Gameplay-Effects)
+[Initialising Stats](Initialising-Stats)
 
 [A Simple Ability](A-simple-ability)
 
